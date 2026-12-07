@@ -43,6 +43,7 @@
       "resolve-url-loader": "latest",
       "source-map-loader": "latest",
       "typescript": "latest",
+      "webpack-dev-middleware": "latest",
       "websocket-driver": "latest",
       "workbox-webpack-plugin": "latest"
     }
